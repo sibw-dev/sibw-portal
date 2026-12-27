@@ -11,6 +11,7 @@
 | World Blocs | https://blocs.sibw.dev/ | 国際枠組み・条約・同盟の比較プラットフォーム |
 | FundMesh | https://fundmesh.sibw.dev/ | 政治資金収支データのネットワーク可視化 |
 | Misc | https://misc.sibw.dev/ | 石油備蓄の現況など、公共データの小規模可視化・実験ツール集 |
+| 石油備蓄の現況 | https://misc.sibw.dev/oil-reserve/ | 資源エネルギー庁の日次速報から日本の石油備蓄推移・代替調達率を可視化 |
 
 ## 技術構成
 
