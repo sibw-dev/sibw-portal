@@ -12,6 +12,8 @@
 | Mekuru | https://mekuru.sibw.dev/ | 政治資金収支データのネットワーク可視化 |
 | Misc | https://misc.sibw.dev/ | 石油備蓄の現況など、公共データの小規模可視化・実験ツール集 |
 | 石油備蓄の現況 | https://misc.sibw.dev/oil-reserve/ | 資源エネルギー庁の日次速報から日本の石油備蓄推移・代替調達率を可視化 |
+| 手取り年収計算 | https://misc.sibw.dev/take-home/ | 2015〜2029年の税制・社会保険料率を世代管理し、手取り・真の控除率・計算式を可視化 |
+| ふるさと納税 上限額計算 | https://misc.sibw.dev/furusato/ | 共働き対応の上限額・減税効果・確定申告を試算。全計算式と基礎テーブルで検証可能 |
 
 ## 技術構成
 
